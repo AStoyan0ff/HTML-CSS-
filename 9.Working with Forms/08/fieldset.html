@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="fieldset.css">
+</head>
+
+<body>
+
+    <form action="#" method="get">
+        <header>
+            <h2>Fieldset</h2>
+            <p>
+                The <strong>fieldset</strong> element is used to group several controls as well as labels within a web
+                form.
+            </p>
+        </header>
+
+        <fieldset>
+            <legend>Login</legend>
+
+            <p class="field">
+                <label for="user">Username</label>
+                <input type="text" name="user" id="user">
+            </p>
+
+            <p class="field">
+                <label for="pass">Password</label>
+                <input type="pass" name="pass" id="pass" required>
+            </p>
+
+            <input type="submit" value="Login">
+        </fieldset>
+    </form>
+
+</body>
+
+</html>

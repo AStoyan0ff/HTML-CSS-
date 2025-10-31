@@ -1,0 +1,47 @@
+body {
+    background: #000;
+}
+
+.container {
+
+    display: flex;
+    border: 2px solid blue;
+    width: 400px;
+    height: 200px;
+    padding: 1rem;
+    border-radius: 0.3rem;
+    background: lightblue;
+}
+
+.container > * {
+    
+    border-radius: 0.3rem;
+    padding: 22px;
+    background: coral;
+    box-shadow: 1px 1px 12px;
+    font-weight: bold;
+}
+
+h1, h2 {
+    filter: drop-shadow(2px 2px 3px #fff);
+}
+
+.stretch {
+    align-items: stretch;
+}
+
+.flex-start {
+    align-items: flex-start;
+}
+
+.center {
+    align-items: center;
+}
+
+.flex-end {
+    align-items: end;
+}
+
+.baseline {
+    align-items: baseline;
+}

@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: lightblue;
+    padding: 3em;
+    display: flex;
+    justify-content: center;
+}
+
+/* Контейнерът за всички карти */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 1.5em;
+    max-width: 900px;
+}
+
+/* Всяка отделна карта */
+.card {
+    position: relative;
+    background-color: #fff;
+    padding: 1.5em 2.5em 1.5em 1.5em;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+/* Съдържанието на картата */
+.card-content h3 {
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-bottom: 0.3em;
+}
+
+.card-content p {
+    opacity: 0.6;
+    font-size: 1em;
+}
+
+/* Жълтата карта */
+.card-number {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: #ffb400;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 0 10px 0 10px;
+    padding: 0.6em 1em;
+}
+
+/* Адаптивност */
+@media (max-width: 600px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}

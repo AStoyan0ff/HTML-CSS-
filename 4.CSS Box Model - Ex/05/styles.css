@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font: 16px/1.5 "Lato", sans-serif;
+}
+
+
+body {
+    
+    border: 2px solid green ;
+    padding: 2rem;
+    background: #fff;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.main-post {
+
+    border: 2px solid gray;
+    padding: 2rem;
+    margin: 2rem;
+    border-radius: 0.3rem;
+    
+}
+
+.main-post header h2 {
+    font-size: 1.75rem;
+    margin-bottom: 1rem;
+    
+}
+
+.content > p:first-of-type {
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.content p {
+    margin-bottom: 1rem;
+}
+
+/* Вътрешно заглавие */
+.content h2 {
+    font-size: 1.75rem;
+    font-weight: 600;
+    margin: 2rem 0 1rem;
+    
+}
+
+/* Footer */
+footer {
+    margin-top: 2rem;
+    font-size: 0.9rem;
+    font-weight: bold;
+    font-style: italic;
+}
+
+footer strong {
+    font-style: normal;
+}
+
+

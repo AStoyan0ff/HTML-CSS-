@@ -1,0 +1,22 @@
+body {
+
+    font: 15px/1.5 "Fira Sans", sans-serif;
+}
+
+form {
+
+    display: flex;
+    max-width: 480px;
+    border: none;
+    border-radius: 0.3em;
+    box-shadow: 0 0 1em 0 rgb(0, 0, 0, 0.5);
+    margin: 0 auto;
+    padding: 2em;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    label {
+        font-weight: bold;
+    }
+}

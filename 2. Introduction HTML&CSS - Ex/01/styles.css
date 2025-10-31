@@ -1,0 +1,8 @@
+img {
+
+    width: 250px;
+    height: 250px;
+    padding: 0.3rem;
+    gap: 1;
+    box-shadow: 0 0.2em 0.2rem 0;
+}

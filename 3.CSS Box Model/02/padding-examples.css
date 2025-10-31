@@ -1,0 +1,24 @@
+body {
+    background: lightblue;
+}
+
+.container {
+    
+    border: 2px solid #000;
+    margin-bottom: 20px;
+    border-radius: 0.3rem;
+}
+
+.first-element {
+    padding: 20px;
+}
+
+.second-element {
+    padding: 10px 30px 20px 40px;
+    padding-left: 2rem;
+}
+
+.third-element {
+    padding: 5%;
+    padding-left: 4rem;
+}

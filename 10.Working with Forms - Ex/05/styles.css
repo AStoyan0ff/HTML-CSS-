@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Kode+Mono:wght@400..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+    font: 14px/1.5 "Kode Mono", sans-serif;
+}
+
+body {
+
+    display: flex;
+    background: #add8e6;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+form {
+
+    background-color: white;
+    padding: 2em;
+    border-radius: 0.3em;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
+    
+}
+
+h2 {
+
+    padding-bottom: 1.1em;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+
+
+fieldset {
+
+    margin: 1em 0;
+    display: block;
+    padding: 1em 1.5em;
+    font-weight: bold;
+
+    legend {
+
+        padding: 0.7em 1.4em;
+        font-weight: bold;
+        opacity: 0.6;
+
+
+    }
+}
+
+.field {
+
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1.5em;
+}
+
+label {
+
+    padding-top: 0.8em;
+    font-weight: bold;
+}
+
+label::after {
+
+    content: '*';
+    padding-left: 0.3em;
+    color: red;
+}
+
+input[type="text"],
+input[type="password"] {
+
+    border: none;
+    border-bottom: 1px solid gray;
+    padding: 0.2em 0;
+    outline: none;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    border-color: orange;
+}
+
+.info {
+
+    opacity: 0.6;
+    font-size: 0.9em;
+    margin-top: 0.2em;
+    font-style: italic;
+}
+
+input[type="date"] {
+
+    display: block;
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid gray;
+    padding: 0.4em 0;
+    outline: none;
+
+}
+
+input[type="submit"] {
+
+    width: 100%;
+    background: #fff;
+    margin-top: 0.8em;
+    border: none;
+    padding: 1em;
+    font-size: 0.5rem 0.8em;
+    font-weight: bold;
+    color: #000;
+    border-radius: 0.3em;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+
+    background: orange;
+    color: white;
+    text-transform: uppercase;
+
+
+    &:active {
+
+        transform: scale(0.95);
+        background: darkgoldenrod;
+    }
+}

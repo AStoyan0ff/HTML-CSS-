@@ -1,0 +1,29 @@
+body {
+    background: lightblue;
+
+}
+
+.container {
+
+    border: 2px solid black;
+    margin-bottom: 1em;
+    padding-left: 1em;
+    border-radius: 0.3em;
+}
+
+.fixed {
+    width: 300px;
+}
+
+.percentage {
+    width: 50%;
+}
+
+.view {
+    width: 50vw;
+}
+
+.min-max {
+    min-width: 100px;
+    max-width: 300px;
+}

@@ -1,0 +1,60 @@
+body {
+    background: lightblue;
+   
+}
+
+section {
+    
+    border: 3px solid black;
+    margin: 2rem;
+    padding: 1rem;
+    border-radius: 0.3rem;
+
+    box-shadow: 
+        0 8px 15px rgba(0, 0, 0, 0.4); 
+}
+
+
+.family {
+
+    font-family: Latp, sans-serif;
+    background: lightcoral;
+}
+
+.font-size {
+
+    font-size: 24px;
+    background: goldenrod;   
+}
+
+.font-bold {
+
+    font-weight: bold;
+    background: orangered;
+}
+
+.font-italic {
+
+    font-style: italic;
+    background: rosybrown;
+}
+
+.font-small-caps {
+
+    font-variant: small-caps;
+    background: green;
+}
+
+* p {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6); */
+    /* text-shadow: 1px 1px 2px #fff; */
+    
+    text-shadow: 
+
+        2px 2px 4px rgba(0, 0, 0, 0.6),
+        -1px -1px 2px rgba(255, 255, 255, 0.8);
+}

@@ -1,0 +1,54 @@
+:root {
+    --clr-background: lightblue;
+    --clr-white: #fff;
+    --clr-gray: #ccc;
+    --clr-red: red;
+    --clr-greeen: #090;
+
+    --bx-shadow: 0 0 1.5rem 0 rgb(0, 0, 0, 0.4);
+    --txt-shadow: 2px 2px 6px;
+}
+
+@media all {
+
+    * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        
+        background: var(--clr-white);
+        font: 14px/1.5 sans-serif;
+        padding: 1.5rem 2rem;
+    }
+
+    .container > * p {
+        padding-top: 0.5rem 0;
+    }
+
+    pre {
+
+        margin: 1.5rem 0;
+        padding-top: 1.5em;
+        background: var(--clr-white);
+        border: 0.5px solid var(--clr-gray);
+        box-shadow: var(--bx-shadow);
+        text-shadow: var(--txt-shadow);
+        border-radius: 0.3rem;
+        opacity: 0.6;
+    }
+
+    .field label {
+        font-weight: bold;
+        margin-bottom: 0.5em;
+
+    }
+
+    .area {
+        opacity: 0.6;
+    }
+
+    
+}    

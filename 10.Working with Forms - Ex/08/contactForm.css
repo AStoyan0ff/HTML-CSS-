@@ -1,0 +1,145 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    padding: 2em;
+    margin: 2em;
+    font: 14px/1.5 sans-serif;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url("https://4kwallpapers.com/images/wallpapers/tropical-beach-1920x1080-14811.jpg");
+}
+
+body>* {
+    width: 100%;
+}
+
+
+.form {
+
+    background-color: none;
+    padding: 2em 2em;
+    border-radius: 0.3em;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
+
+    max-width: 480px;
+}
+
+legend {
+
+    color: black;
+    opacity: 0.6;
+    font-size: 1.8em;
+    font-weight: bold;
+    padding-bottom: 2em;
+    text-decoration: underline;
+    text-shadow: 0 0 0.5em 0 rgb(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.field {
+
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1.5em;
+}
+
+.field > * {
+
+    background: none;
+    text-shadow: 0 0 0.5em 0 rgb(0, 0, 0, 0.4);
+    color: #000;
+    opacity: 0.8;
+
+
+}
+
+
+label {
+
+    font-weight: bold;
+    margin-bottom: 0.2em;
+
+
+}
+
+label::after {
+
+    content: '*';
+    color: yellow;
+    padding-left: 0.3em;
+}
+
+
+
+input[type="text"],
+input[type="email"],
+input[type="subject"],
+input[type="submit"],
+textarea {
+
+    border: none;
+    border-bottom: 1px solid gray;
+    padding: 0.3em 0;
+    outline: none;
+
+}
+
+
+textarea {
+
+    resize: 1;
+    overflow: hidden;
+    height: 1.5em;
+    white-space: nowrap;
+}
+
+
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="subject"]:focus,
+input[type="submit"]:focus,
+textarea:focus {
+
+    border-color: white;
+
+}
+
+.info {
+
+    opacity: 0.6;
+    font-size: 0.9em;
+    margin-top: 0.2em;
+    font-style: italic;
+    color: white;
+}
+
+input[type="button"] {
+
+    width: 100%;
+    background: none;
+    border: none;
+    padding: 1em;
+    font-size: 1em;
+    font-weight: bold;
+    color: white;
+    text-transform: uppercase;
+    text-shadow: 0 0 0.5em 0 rgb(0, 0, 0, 0.4);
+    border-radius: 0.4em;
+    cursor: pointer;
+
+    &:active {
+
+        transform: scale(0.97);
+        background: #754386;
+        box-shadow: 0 0 0.5em 0 rgb(0, 0, 0, 0.4);
+    }
+}

@@ -1,0 +1,147 @@
+@import url(https://fonts.googleapis.com/css2?family=Comic+Neue&display=swap);
+
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+html {
+    box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+html {
+
+    font-family: "Comic Neue", sans-serif;
+    line-height: 1.5;
+}
+
+p, ul, ol {
+    margin-bottom: 1.5em;
+}
+
+body {
+    padding: 2em;
+}
+
+h2 {
+    margin-bottom: 1em;
+}
+
+.planets {
+    
+    --border-size: 4px;
+    border-color: #ddd;
+    margin-bottom: 0.2em;           
+    border-radius: 8px; 
+}
+
+.planets li, 
+.planets summary {
+
+    line-height: 1.4;
+    display: flex;
+    flex: 1 1 auto;
+}
+
+.planets ul {
+
+    padding-top: 0.2em;
+    padding-left: 0;
+}
+
+.planets ul li {
+
+    border-left: 4px solid #ddd;
+    display: flex;
+    align-items: center;
+    margin-left: 0.25em;
+}
+
+.planets ul li:last-child {
+    border-color: transparent;
+}
+
+.planets ul li:before {
+
+    content: "";
+    order: -2;
+    display: block;
+    align-self: flex-start;
+    flex: 0 0 1.5em;
+    width: 1.5em;
+    height: 1.1em;
+    border: 3px solid #ddd;
+    border-width: 0 0 4px 4px;
+    position: relative;
+    top: -0.5em;
+    left: -4px;
+
+}
+
+.planets ul li:last-child:before {
+    border-bottom-left-radius: 0.5em;
+}
+
+.planets summary {
+
+    display: flex;
+    cursor: pointer;
+    align-items: center;
+    font-weight: bold;
+}
+
+/* Премахване на маркера 🔻 */
+.planets summary::marker {
+    display: none;
+}
+
+.planets summary:focus {
+    outline: none;
+}
+
+/* Хоризонтални разклонения */
+.planets summary::before {
+
+    content: "";
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    order: -1;
+    flex: 0 0 1.5em;
+    width: 1.5em;
+    height: 1.5em;
+    font-size: 1rem;
+    line-height: 1;
+    border-radius: 50%;
+    background: #ddd;
+    margin-right: 0.4em;
+    background-size: 50% 50%;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-left: -0.3em;
+}
+
+.planets summary::before {
+
+    content: "+";
+    background-color: #090;
+    z-index: 1;
+    color: white;
+    line-height: 0.5em;
+    text-align: center;
+}
+
+.planets details {
+    flex: 1 1 auto;
+}
+
+.planets details[open] > summary::before {
+    content: "-";
+}

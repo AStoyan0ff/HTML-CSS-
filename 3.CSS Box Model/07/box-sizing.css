@@ -1,0 +1,19 @@
+.container {
+    
+    border: 5px solid black;
+    width: 300px ;
+    padding: 20px;
+    margin-bottom: 20px;
+    background: lightblue;
+    
+}
+
+.content-box {
+    box-sizing: content-box;
+    
+    
+}
+
+.border-box {
+    box-sizing: border-box;
+}

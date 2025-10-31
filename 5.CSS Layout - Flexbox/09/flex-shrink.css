@@ -1,0 +1,44 @@
+body {
+    background: #000;
+}
+
+.container {
+
+    display: flex;
+    width: 300px;
+    padding: 1em;
+    align-items: flex-start;
+    border: 2px solid blue;
+    background: lightblue;
+}
+
+.container > * {
+    
+    border-radius: 0.3rem;
+    padding: 20px;
+    flex-basis: 300px;
+    background: coral;
+    box-shadow: 1px 1px 12px;
+    font-weight: bold;
+}
+
+h1, h2 {
+    filter: drop-shadow(2px 2px 4px #7967f0);
+}
+
+.shrink-default .item {
+    flex-shrink: 1;
+}
+
+.shrink-zero .item {
+    flex-shrink: 0;
+    max-width: 900px;
+}
+
+.shrink-2nd-child .item {
+    flex-shrink: 0;
+}
+
+.shrink-2nd-child .item:nth-child(2) {
+    flex-shrink: 1;
+}

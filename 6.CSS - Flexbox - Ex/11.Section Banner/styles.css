@@ -1,0 +1,99 @@
+/* @import url(https://fonts.googleapis.com/css2?family=Comic+Neue&display=swap); */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    font: 16px/1.5 sans-serif;
+    background: lightblue;
+    min-height: 100vh;
+    padding: 2em;
+}
+
+main {
+
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    padding: 2em;
+    gap: 2em;
+    border-radius: 0.3em;
+    box-shadow: 0.2em 0.2em 0.2em 0 rgba(0, 0, 0, 0.6);
+}
+
+main header {
+    padding-bottom: 0.5em;
+}
+
+main h3, main h2 {
+
+    text-shadow: 2px 2px 5px;
+    line-height: 1;
+}
+
+
+main h3 {
+    opacity: 0.6;
+}
+
+main .text {
+
+    opacity: 0.8;
+    padding-bottom: 1.5em;
+    text-shadow: 2px 2px 5px;
+}
+
+.button {
+
+    display: inline-block;
+    text-decoration: none;
+    padding: 0.6em 1.2em;
+    border-radius: 0.3em;
+}
+
+.btn .first {
+    
+    background: rebeccapurple;
+    color: white;
+}
+
+.btn .second {
+    
+    background: lightgray;
+    color: grey;
+}
+
+.button + .button {
+    margin-left: 1.5em;
+}
+
+.button:active {
+
+    position: relative;
+    top: 2px;
+    box-shadow: 0.2em 0.2em 0.2em 0 rgba(0, 0, 0, 0.6);
+    
+}
+
+img {
+    
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+main .media {
+    
+    flex-grow: 0;
+    flex-shrink: 0;
+    flex-basis: 33%; 
+
+    order: 1;
+    overflow: hidden;
+    position: relative;
+    border-radius: 0.3em;
+}

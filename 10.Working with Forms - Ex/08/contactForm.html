@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./contactForm.css">
+</head>
+
+<body>
+
+    <form  class="form" action="">
+        <article class="article">
+            <legend>Contact Form</legend>
+
+            <section class="field">
+                <label for="name">Your Name</label>
+                <input type="text" name="name" id="name" required>
+                <span class="info">First and Last name is enough</span>
+            </section>
+
+            <section class="field">
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email" required>
+                <span class="info">example: john.doe@gmail.com</span>
+            </section>
+
+            <section class="field">
+                <label for="subject">Subject</label>
+                <input type="subject" name="subject" id="subject" required>
+                <span class="info">What is this about?</span>
+            </section>
+
+            <section class="field">
+                <label for="message">Message</label>
+                <textarea name="message" placeholder="" rows="2"></textarea>
+                <span class="info">Let us know what you need</span>
+            </section>
+
+            <section class="field">
+                <input type="button" value="Send">
+            </section>
+
+        </article>
+    </form>
+
+</body>
+
+</html>

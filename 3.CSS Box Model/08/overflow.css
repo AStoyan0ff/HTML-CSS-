@@ -1,0 +1,28 @@
+body {
+    background: lightblue;
+}
+
+section {
+    
+    width: 300px;
+    height: 100px;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 3px solid black;
+}
+
+.visible {
+    overflow: visible;
+}
+
+.hidden {
+    overflow: hidden;
+}
+
+.scroll {
+    overflow: scroll;
+}
+
+.overflow-auto {
+    overflow: auto;
+}

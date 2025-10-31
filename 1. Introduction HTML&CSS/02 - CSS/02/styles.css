@@ -1,0 +1,29 @@
+/* body {
+    font: 16px/1rem Lato sans-serif;
+} */
+
+div p {
+    color: darkblue;
+}
+
+span {
+    color: darkred;
+}
+
+* li {
+    list-style-type: circle;
+}
+
+
+/* ul > li {
+    list-style-type: circle;
+} */
+
+p + p {
+    background-color: rgb(185, 185, 185);
+}
+
+p ~ span {
+    font-weight: bold;
+}
+

@@ -1,0 +1,73 @@
+@import url(https://fonts.googleapis.com/css2?family=Agbalumo&display=swap);
+
+:root {
+
+    --clr-white: #fff;
+    --clr-gray: #ccc;
+    --clr-red: red;
+    --clr-greeen: #090;
+
+    --bx-shadow: 0 0 1.5rem 0 rgb(0, 0, 0, 0.4);
+    --txt-shadow: 2px 2px 6px;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 1200xp;
+    width: 100%;
+    font: 14px/1.5 Agbalumo, sans-serif;
+    padding: 1.5rem 2rem;
+    background: var(--clr-white);
+}
+
+
+
+.container h2 {
+    margin-top: 1.5rem 0.5rem; 
+    padding: 0;
+}
+
+.container >* p {
+    padding-top: 0.5rem 0;
+}
+
+pre {
+
+    margin: 1.5rem 0;
+    background: var(--clr-white);
+    border: 0.5px solid var(--clr-gray);
+    box-shadow: var(--bx-shadow);
+    text-shadow: var(--txt-shadow);
+    border-radius: 0.3rem;
+    opacity: 0.6;
+}
+
+.container input[type="Search"] {
+
+    padding: 0.5rem;
+    border: 1px solid var(--clr-gray);
+    box-shadow: var(--bx-shadow);
+    border-radius: 0.3rem;
+}
+
+.container input[type="Submit"] {
+
+    padding: 0.5rem 1rem;
+    margin-left: 0.5rem;
+    background-color: var(--clr-red);
+    color: var(--clr-white);
+    box-shadow: var(--bx-shadow);
+    cursor: pointer;
+    border-radius: 0.3rem;
+}
+
+input[type="submit"]:hover {
+    background: var(--clr-greeen);
+    box-shadow: var(--bx-shadow);
+
+}

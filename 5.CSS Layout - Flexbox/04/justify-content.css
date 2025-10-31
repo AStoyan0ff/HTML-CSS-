@@ -1,0 +1,50 @@
+body {
+    background: #000;
+}
+
+.container {
+
+    display: flex;
+    border: 2px solid blue;
+    width: 400px;
+    padding: 1rem;
+    border-radius: 0.3rem;
+    background: lightblue;
+}
+
+.container > * {
+    
+    border-radius: 0.3rem;
+    padding: 22px;
+    background: coral;
+    box-shadow: 1px 1px 12px;
+    font-weight: bold;
+}
+
+h1, h2 {
+    filter: drop-shadow(2px 2px 5px #ff0000);
+}
+
+.start {
+    justify-content: start;
+}
+
+.center {
+    justify-content: center;
+}
+
+.end {
+    justify-content: end;
+}
+
+.space-between {
+    justify-content: space-between;
+}
+
+.space-around {
+    justify-content: space-around;
+}
+
+.space-evenly {
+    justify-content: space-evenly;
+}

@@ -1,0 +1,37 @@
+body {
+    background-color: rgb(11, 11, 11);
+}
+
+.button {
+
+    display: inline-block;
+    color: #fff;
+    background: rebeccapurple;
+    text-decoration: none;
+    padding: 0.5em 1.3em;
+    border-radius: 0.4em;
+}
+
+.button + .button {
+    margin-left: 1em;
+}
+
+.button .secondary {
+
+    background: gray;
+    color: #666;
+}
+
+.media:empty {
+    
+    background: #ccc;
+    border: 1px soli #eee;
+}
+
+.button:active {
+    
+    position: relative;
+    top: 0.10em;
+    box-shadow: -0.2em 0.2em 0.5em 0 rgba(0, 0, 0, 0.4);
+}
+

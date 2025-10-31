@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Kode+Mono:wght@400..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+
+    --font-sizeShrift: 14px/1.5 "Lato", sans-serif;
+    --clr-boxShadow: 0 0 1em 0 rgb(0, 0, 0, 0.4);
+    --clr-bord: 2px solid green;
+    --clr-textShadow: 2px 2px 8px;
+}
+
+@media all {
+
+    *,
+    *::after,
+    *::before {
+
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    html {
+        font-family: var(--font-sizeShrift);
+    }
+
+    body {
+        
+        display: flex;
+        height: 100vh;
+        justify-content: center;
+        align-items: center;
+        margin: 0 auto;
+        padding: 2em 0;
+    }
+
+    .container {
+        
+        border: var(--clr-bord);
+        padding: 4em 4em;
+        background: inherit;
+    }
+
+    .content {
+
+        border: none;
+        box-shadow: var(--clr-boxShadow);
+        padding: 1.5em;
+        margin-bottom: 1em;
+    }
+    
+    h4 {
+        padding-bottom: 1em;
+    }
+
+    .content, h4, p {
+        text-shadow: var(--clr-textShadow);
+    }
+
+    .content p {
+        opacity: 0.8;
+    }
+
+}

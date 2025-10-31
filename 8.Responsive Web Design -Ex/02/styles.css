@@ -1,0 +1,113 @@
+body {
+
+    background: lightblue;
+    padding: 2em 4em;
+}
+
+.container h3 {
+
+    color: green;
+    padding-left: 2em;
+}
+
+.container {
+    
+    border: 1px solid lightgrey;
+    background: white;
+    border-radius: 0.3em;
+    box-shadow: 0 0 1em 0 rgb(0, 0, 0, 0.3);
+}
+
+.container nav {
+
+    display: flex;
+    align-items: center;
+    padding: 1em;
+    background: #3a3a3a;
+    
+}
+
+nav ul  {
+    
+    display: flex;
+    flex: 1 1 auto;
+    list-style: none;
+}
+
+nav ul li {
+    flex: 1 1 auto;
+}
+
+nav ul li a {
+
+    display: block;
+    color: white;
+    text-decoration: none;
+    opacity: 0.8;
+}
+
+.main {
+    display: flex;
+    flex-direction: row;
+}
+
+.main main {
+    padding: 0.5em 2em;
+}
+
+.main main p:last-child {
+    padding-bottom: 2em;
+}
+
+.container aside {
+    padding: 0 2em;
+    
+    
+}
+
+footer {
+    
+    display: flex;
+    padding-top: 1em;
+    justify-content: center;
+    background: #3a3a3a;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    
+    body {
+        font-size: 16px;
+    }
+
+    .container nav {
+        padding: 0;
+    }
+
+    nav ul {
+
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        padding: 0;
+    }
+
+    nav ul li {
+
+        width: 100%;
+        border-collapse: collapse;
+        padding: 0.7em;
+        border-bottom: 1px solid #aaa;
+        text-align: center;
+    }
+
+    nav ul li:last-child {
+        border-bottom: none;
+    }
+
+    .main {
+        flex-direction: column;
+    }
+}
+    

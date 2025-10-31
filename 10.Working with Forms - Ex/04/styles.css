@@ -1,0 +1,105 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font: 16px/1.5 sans-serif;
+}
+
+body {
+    background-image: url("https://images.hdqwalls.com/download/after-sunset-minimal-4k-zm-1920x1080.jpg");
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    perspective: 1000px;
+    
+}
+
+form {
+
+    background-color: white;
+    padding: 2rem;
+    border-radius: 0.3rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
+    width: 380px;
+    transform-style: preserve-3d;
+    transition: transform 0.8s ease, box-shadow 0.8s ease;
+}
+
+/* 3D ефектът  =) */
+form:hover {
+
+    transform: rotateX(45deg) rotateY(10deg) translateY(20px);
+    box-shadow: 0 40px 60px rgba(0, 0, 0, 0.8);
+}
+
+article {
+    border: none;
+    
+}
+
+legend {
+
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    display: block;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1.5rem;
+}
+
+label {
+
+    font-weight: bold;
+    margin-bottom: 0.3rem;
+}
+
+input[type="text"],
+input[type="password"] {
+
+    border: none;
+    border-bottom: 1px solid gray;
+    padding: 0.2rem 0;
+    outline: none;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    border-color: orange;
+}
+
+.info {
+    opacity: 0.6;
+    font-size: 0.9rem;
+    margin-top: 0.2rem;
+    font-style: italic;
+}
+
+input[type="submit"] {
+
+    width: 100%;
+    background: #fff;
+    border: none;
+    padding: 1rem;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #000;
+    border-radius: 0.3rem;
+    cursor: pointer;
+    transition: background 0.5s ease, transform 0.3s ease-in-out;
+}
+
+
+input[type="submit"]:hover {
+
+    background-image: url("https://img-c.udemycdn.com/course/750x422/5591246_ebc6_2.jpg");
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+}

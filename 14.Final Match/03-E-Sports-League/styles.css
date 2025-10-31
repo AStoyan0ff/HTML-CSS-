@@ -1,0 +1,343 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    max-width: 1920px;
+    font-family: inherit;
+    overflow-x: hidden;
+}
+
+body>* {
+    width: 100%;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.header {
+
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+}
+
+.logo img {
+
+    height: auto;
+    width: 25%;
+}
+
+.nav ul {
+
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav a {
+
+    font-family: "PT Sans", sans-serif;
+    text-decoration: none;
+    color: #fce8b1;
+    font-weight: 500;
+    text-transform: uppercase;
+    transition: color 0.3s ease-in-out;
+}
+
+.nav a:hover {
+    color: red;
+}
+
+.hero {
+
+    position: relative;
+    width: 100%;
+    height: 100vh;
+
+    background: url("./03-E-Sports-League-Resources/images/hero-bg.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    padding-left: 100px;
+}
+
+.overlay {
+
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+}
+
+.hero-content {
+
+    position: relative;
+    max-width: 600px;
+    z-index: 2;
+}
+
+.hero-content h1 {
+
+    color: #fce8b1;
+    font-size: 4.5em;
+    font-weight: normal;
+    margin-bottom: 20px;
+    margin-left: 0.3em;
+}
+
+.hero-content p {
+
+    font-family: "PT Sans", sans-serif;
+    font-size: 1.5em;
+    color: #fce8b1;
+    max-width: 26ch;
+    padding-top: 0.5em;
+    margin-left: 0.8em;
+    font-weight: normal;
+}
+
+.mission-section {
+
+    background-color: #171720;
+    color: #fce8b1;
+    padding: 100px 80px;
+    display: flex;
+    justify-content: center;
+
+}
+
+.mission-section .container {
+
+    display: flex;
+    gap: 80px;
+    padding: 2em;
+
+}
+
+.mission-box {
+    flex: 1;
+}
+
+.mission-box h2 {
+    /* font-family: "PT Sans", sans-serif; */
+    font-family: "PT Serif", serif;
+    font-size: 4em;
+    margin-bottom: 20px;
+    color: #f8e5b3;
+    font-weight: normal;
+}
+
+.mission-box p {
+
+    font-family: "PT Sans", sans-serif;
+    font-size: 1.4em;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    color: #dfe0a0;
+}
+
+.read-more {
+
+    background: transparent;
+    border: 1px solid #b0825c;
+    color: #b0825c;
+    padding: 15px 25px;
+    font-size: 0.95em;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    font-weight: bold;
+}
+
+.read-more:hover {
+
+    background-color: #d4af37;
+    color: #000;
+}
+
+
+.line {
+
+    border: none;
+    border-top: 1px solid #f8e5b3;
+    margin: 0;
+}
+
+/* ---------- PARTNERS SECTION ---------- */
+.partners-section {
+    background-color: #171720;
+    color: #f8e5b3;
+    text-align: center;
+    padding: 80px 60px;
+}
+
+.partners-section h2 {
+
+    font-family: "PT Serif", serif;
+    font-size: 4em;
+    margin-bottom: 15px;
+    font-weight: normal;
+}
+
+.partners-intro {
+
+    font-family: "PT Sans", sans-serif;
+    font-size: 1.3em;
+    color: #dfe0a0;
+    margin-bottom: 60px;
+    padding-top: 1em;
+}
+
+.partners-logos {
+
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.partner-card {
+
+    background-color: #3f3e44;
+    border-radius: 12px;
+    padding: 25px;
+    width: 160px;
+    height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease-in-out;
+}
+
+.partner-card:hover {
+    transform: translateY(-5px);
+}
+
+.partners-footer {
+
+    font-family: "PT Sans", sans-serif;
+    font-size: 1.3em;
+    color: #dfe0a0;
+
+}
+
+/* ---------- UPCOMING MATCHES SECTION ---------- */
+.matches-section {
+    font-family: "PT Sans", sans-serif;
+    background-color: #fff8f0;
+    text-align: center;
+    padding: 100px 20px;
+
+}
+
+.matches-section h2 {
+    font-weight: normal;
+    font-size: 3em;
+    margin-bottom: 30px;
+    color: #b0825c;
+}
+
+.matches-subtitle {
+    font-size: 1.2em;
+    margin-bottom: 50px;
+}
+
+.matches-list {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.match-card {
+
+    background: #f4e3d0;
+    border-left: 6px solid #b0825c;
+    border-radius: 0.3em;
+    padding: 18px 25px;
+    width: 50%;
+    font-size: 1.3em;
+    text-align: left;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.match-card:hover {
+
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+footer {
+    
+    padding-left: 14em;
+    background-color: #171720;
+    margin-top: 40px;
+    text-align: start;
+    color: #9f9497;
+    font-size: 1.2em;
+    
+}
+
+.footer-content {
+
+    display: flex;
+    justify-content: space-between;
+    text-align: start;
+    flex-wrap: wrap;
+    margin-bottom: 2em;
+    
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 200px;
+    margin-bottom: 20px;
+   
+    
+}
+
+.footer-section h3 {
+
+    font-family: "PT Serif", serif;
+    color: #fff;
+    margin-bottom: 1em;
+    font-size: 2em;
+    font-weight: normal;
+
+
+}
+
+.footer-section p {
+    font-family: "PT Sans", sans-serif;
+    padding-bottom: 1em;
+    font-size: 1em;
+}
+.copyright {
+    
+    padding: 3em 0 ;
+    text-align: start;
+    border-top: 1px solid #3a3a41;
+    font-size: 1em;
+    
+}

@@ -1,0 +1,64 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap'); */
+
+html {
+    background: lightblue;
+    padding: 4em 2em;
+}
+
+img {
+    box-shadow: 2px 2px 6px grey;
+}
+
+.puctures {
+
+    padding: 0 2em;
+    max-width: 1200px;
+    margin: 2em auto;
+    
+}
+
+.gallery {
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2em ;
+}
+
+.gallery li {
+    
+    flex: 1 1 25ch; 
+    overflow: hidden;
+    display: flex;
+    border: 0.3em solid black;
+    background: white;
+    border-radius: 0.2em;
+    box-shadow: 0 0 1em 0 rgb(0, 0, 0, 0.6);
+    padding: 1em;
+}
+
+.gallery a {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-decoration: none;
+    color: gray;
+    line-height: 1;
+    position: relative;
+    padding-bottom: 2em;
+
+}
+
+.gallery a .name {
+
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    padding-top: 1em;
+    font-style: italic;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+}
+

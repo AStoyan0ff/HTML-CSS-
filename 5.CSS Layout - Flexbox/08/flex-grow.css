@@ -1,0 +1,53 @@
+body {
+    background: lightblue;
+}
+
+.container {
+
+    display: flex;
+    width: 400px;
+    padding: 1em;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    border: 2px solid blue;
+    background: black;
+    box-shadow: 2px 2px 4px green
+}
+
+.container > * {
+    
+    border-radius: 0.3rem;
+    padding: 22px;
+    background: coral;
+    box-shadow: 1px 1px 12px;
+    font-weight: bold;
+}
+
+h1, h2 {
+    color: rebeccapurple;
+    filter: drop-shadow(2px 2px 5px rgb(74, 0, 153));
+}
+
+.grow-default .item {
+    flex-grow: 0;
+}
+
+.grow-one .item {
+    flex-grow: 1;
+}
+
+.grow-2nd-child .item:nth-child(2) {
+    flex-grow: 1;
+}
+
+.grow-proportionally .item:nth-child(1) {
+    flex-grow: 1;
+}
+
+.grow-proportionally .item:nth-child(2) {
+    flex-grow: 2;
+}
+
+.grow-proportionally .item:nth-child(3) {
+    flex-grow: 3;
+}

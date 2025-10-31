@@ -1,0 +1,30 @@
+body {
+    background: lightblue;
+}
+
+.container {
+
+    border: 2px solid black;
+    margin: 2em;
+    padding: 2%;
+    border-radius: 0.3em;
+}
+
+.fixed {
+    height: 200px;
+}
+
+.percentage {
+    height: 50%;
+}
+
+.view {
+    height: 50vh;
+}
+
+.min-max {
+    
+    /* height: 80%; */
+    min-height: 100px;
+    max-height: 300px;
+}

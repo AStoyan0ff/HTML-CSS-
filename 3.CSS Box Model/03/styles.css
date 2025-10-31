@@ -1,0 +1,26 @@
+body {
+    background: lightblue;
+}
+
+.container {
+
+    border: 2px solid black;
+    padding: 1rem;
+    
+    border-radius: 0.4rem;
+}
+
+
+#uniform {
+    margin: 5px;
+}
+
+#non-uniform {
+
+    margin: 10px 30px 20px 40px;
+    position: relative;
+}
+
+#negative {
+    margin-top: -20px;
+}

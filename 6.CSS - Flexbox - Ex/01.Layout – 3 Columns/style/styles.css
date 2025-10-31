@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    background: lightblue;
+    font: 14px/1.5 Lato, sans-serif;
+    min-height: 100vh;
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+
+    max-width: 90ch;
+    margin: 0 auto;
+    padding: 1.5em 1.2em;
+
+}
+
+.site {
+    background: #fff;
+    padding: 2em 2em;
+    border-radius: 0.3em;
+    box-shadow: 0 0 1em 0 rgb(0, 0, 0, 0.3);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2em 4em;
+}
+
+.site > header,
+.site > footer {
+    flex: 0 0 100%;
+}
+
+.site > header::after,
+.site > footer::before {
+
+    display: block;
+    content: '';
+    width: 5em;
+    height: 2px;
+    background-color: #eee;
+    margin: 0.5em auto;
+}
+
+.site > header {
+    text-align: center;
+}
+
+.site > header p,
+.site > footer p {
+
+    opacity: 0.6;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.site > header p {
+
+    font-size: 1.2em;  
+    font-style: italic;
+    max-width: 25em;
+    padding-bottom: 1em; 
+}
+
+.site > footer p {
+
+    max-width: 50em;
+    opacity: 0.6;
+}
+
+.site article {
+    flex: 1 1 calc((100% - (2 * 4em)) / 3);
+} 
+

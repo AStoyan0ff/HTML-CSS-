@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font: 14px/1.5 Lato, sans-serif;
+    padding: 2em 4em;
+}
+
+body::before {
+
+    background: #369;
+    color: white;
+    padding: 1em 2em;
+    margin-bottom: 1em;
+    border-radius: 0.3em;
+}
+
+pre {
+        
+    max-width: 100%;
+    width: fit-content;
+    overflow: auto;
+    background: white;
+    text-shadow: 2px 2px 3px;
+    border-radius: 0.3em;
+    padding: 0.2em;
+    opacity: 0.6;
+}
+
+p {
+    padding-bottom: 0.5em;
+}
+
+@media (hover: hover) {
+    body::before {
+
+        display: block;
+        content: 'The device does support hover';
+    }
+}

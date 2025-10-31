@@ -1,0 +1,52 @@
+body {
+    background: black;
+}
+
+.container {
+
+    display: flex;
+    border: 2px solid blue;
+    width: 400px;
+    height: 200px;
+    padding: 1rem;
+    border-radius: 0.3rem;
+    background: lightblue;
+    align-items: start;
+}
+
+.container > * {
+    
+    border-radius: 0.3rem;
+    padding: 22px;
+    background: coral;
+    box-shadow: 1px 1px 12px;
+    font-weight: bold;
+}
+
+h1, h2 {
+    filter: drop-shadow(2px 2px 3px #090);
+}
+
+.start .item:nth-child(2) {
+
+    align-self: flex-start;
+    background: lightgreen;
+}
+
+.center .item:nth-child(2) {
+
+    align-self: center;
+    background: lightgreen;
+}
+
+.end .item:nth-child(2) {
+
+    align-self: flex-end;
+    background: lightgreen;
+}
+
+.baseline .item:nth-child(2) {
+
+    align-self: baseline;
+    background: lightgreen;
+}

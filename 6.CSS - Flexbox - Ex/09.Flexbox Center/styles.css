@@ -1,0 +1,39 @@
+@import url(https://fonts.googleapis.com/css2?family=Comic+Neue&display=swap);
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    padding: 4rem 4rem;
+    background: lightblue;
+    font: 16px/1.5 "Comic Neue", sans-serif;
+    display: flex;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+ul, p {
+    padding-bottom: 1.5rem;
+}
+
+ul {
+    padding-left: 2rem;
+}
+
+div header {
+    padding-bottom: 0.5rem;
+}
+
+div {
+    
+    min-width: 600px;
+    background: white;
+    border-radius: 0.3rem;
+    box-shadow: 2px 2px 5px;
+    padding: 2rem;
+}

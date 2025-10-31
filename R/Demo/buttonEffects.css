@@ -1,0 +1,46 @@
+button {
+  
+  position: relative;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  z-index: 1;
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+
+/* Ефект при натискане */
+button:active {
+  transform: scale(0.95);
+}
+
+/* Светещ фон зад бутона */
+button::before {
+  content: "";
+  position: absolute;
+  inset: 0; /* запълва целия бутон */
+  background: linear-gradient(135deg, #818cf8, #4f46e5, #312e81);
+  z-index: -2;
+  border-radius: inherit;
+}
+
+/* Glow ефект */
+button::after {
+  content: "";
+  position: absolute;
+  inset: -6px; /* малко по-голямо от бутона */
+  background: inherit;
+  filter: blur(12px);
+  z-index: -3;
+  border-radius: inherit;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+button:hover::after {
+  opacity: 1;
+}

@@ -1,0 +1,18 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+*,
+*::before,
+*::after {
+
+  box-sizing: inherit;
+  font: inherit;
+}
+
+html {
+
+  box-sizing: border-box;
+  font: 16px/1.5 Caveat, Lato, sans-serif;
+}

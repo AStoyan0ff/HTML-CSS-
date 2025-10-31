@@ -1,0 +1,68 @@
+@import url(https://fonts.googleapis.com/css2?family=Agbalumo&display=swap);
+
+
+@media all {
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+
+        max-width: 1200px;
+        width: 100%;
+        background: #000;
+        font: 14px/1.5 Verdana, Geneva, Tahoma, sans-serif;
+        padding: 2em 3em;
+    }
+
+    
+
+    .container h1, h2 {
+    
+        font-family: Agbalumo, sans-serif;
+        color: red;
+        font-size: 1.7em;
+        padding: 0.1em 0;
+        margin-top: 0.5rem;
+        
+    }
+
+    .container h2 {
+        margin-top: 1.5rem;
+    }
+
+    p {
+        padding-top: 1rem 0;
+        text-shadow: 2px 2px 7px;
+        color: #fff;
+       
+    }
+
+    pre {
+        
+        color: white;
+        background: inherit;
+        border: 0px solid cyan;
+        box-shadow: 0 0 5px blue, 0 0 10px cyan;
+        text-shadow: 2px 2px 3px;
+        border-radius: 0.3em;
+        padding: 1em 0;
+        margin-top: 1em;
+        opacity: 0.6;
+    }
+    
+    .identify {
+        
+        background-color: #fff;
+        margin-top: 2rem;
+        padding: 0.5em;
+        border-radius: 0.3em;
+        border: 0px solid inherit;
+        
+        box-shadow: 0 0 1.5rem 0 rgb(0, 0, 0, 0.3);
+    }
+}
+

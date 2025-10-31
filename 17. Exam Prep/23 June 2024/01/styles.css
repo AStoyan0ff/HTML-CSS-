@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Gochi+Hand&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    background: #e0e0e0;
+    font-family: "Gochi Hand", cursive;
+    padding: 28px;
+    margin: 0 auto;
+    min-height: 100vh;
+}
+
+body > * {
+    width: 100%;
+}
+
+img {
+
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.container {
+    
+    width: 80%;
+    height: auto;
+    margin: 0 auto;
+    background: #fff;
+    box-shadow: 0 0 1em 0 rgb(0, 0, 0, 0.6);
+    border-radius: 1em;
+
+    .inner {
+
+        position: relative;
+        padding: 2em;
+
+        .media {
+            position: relative;
+        }
+
+        .media img {
+            
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+            border-radius: 1em 1em 0 0;
+        }
+
+        .title {
+
+            position: absolute;
+            bottom: 50px;
+            right: 0;
+            left: 0;
+            right: 0;
+
+            width: 90%;
+            margin: auto;
+            background: #f5f5f5;
+            padding: 1em;
+            border-radius: 1em;
+            
+            margin-top: 2.5em;
+
+
+            h2 {
+                display: flex;
+                justify-content: center;
+                padding-bottom: 0.5em;
+            }
+
+            .text {
+                text-align: center;
+                color: #666;
+            }
+        }
+
+    }
+
+    .info {
+        background: #f9f9f9;
+        border-radius: 1em;
+
+        .name {
+
+            font-weight: bold;
+            padding-bottom: 2em;
+            font-size: 1.3em;
+            line-height: 2;
+        }
+
+        p {
+            line-height: 1.5;
+            color: #666;
+
+        }
+    }
+}

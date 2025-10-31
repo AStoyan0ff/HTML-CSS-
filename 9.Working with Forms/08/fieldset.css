@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+:root {
+
+    --clr-white: #fff;
+    --clr-gray: #ccc;
+    --clr-red: red;
+    --clr-greeen: #090;
+
+    --bx-shadow: 0 0 1.5rem 0 rgb(0, 0, 0, 0.4);
+    --txt-shadow: 2px 2px 6px;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font: 14px/1.5 Lato, sans-serif;
+}
+
+body,
+input,
+legend,
+input {
+    font: inherit;
+}
+
+body {
+
+    min-height: 100vh;
+    background: lightblue;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 3em;
+    
+}
+
+body > * {
+    width: 100%;
+}
+
+h2 {
+    padding-bottom: 1em;
+}
+
+header p {
+    font-style: italic;
+    font-weight: bold;
+}
+
+
+
+form {
+
+    max-width: 768px;
+    background: #fff;
+    border-radius: 0.3em;
+    box-shadow: 0 0 1em 0 rgb(0, 0, 0, 0.4);
+    padding: 2em 3em;
+    margin: 0 auto;
+}
+
+/* pre {
+
+    margin: 1.5rem 0;
+    padding: 1.5em;
+    background: var(--clr-white);
+    border: 0.5px solid var(--clr-gray);
+    box-shadow: var(--bx-shadow);
+    text-shadow: var(--txt-shadow);
+    border-radius: 0.3rem;
+    opacity: 0.6;
+} */
+
+.field {
+    padding-bottom: 1.5em;
+
+    & > label {
+        display: block;
+        font-weight: bold;
+    }
+
+    input[type="text"],
+    input[type="pass"] {
+
+        border: 2px solid gray;
+        padding: 0.5em 0.8em;
+        border-radius: 0.3em;
+        display: block;
+        width: 100%;
+
+        &:focus {
+            border: darkorange;
+        }
+    }
+}  
+
+input[type="submit"] {
+
+    display: block;
+    width: 100%;
+    text-align: center;
+    border: none;
+    padding: 1em 1.5em;
+    background: orange;
+    border-radius: 0.3em;
+    color: white;
+    outline: none;
+}
+
+fieldset  {
+    
+    display: block;
+    padding: 2em;
+    font-weight: bold;
+
+    legend {
+        padding: 0.7em;
+    }
+}

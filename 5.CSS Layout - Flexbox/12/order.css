@@ -1,0 +1,58 @@
+body {
+    background: #000;
+}
+
+.container {
+
+    display: flex;
+    border: 2px solid blue;
+    width: 400px;
+    padding: 1rem;
+    border-radius: 0.3rem;
+    background: lightblue;
+    align-items: start;
+}
+
+.container > * {
+    
+    border-radius: 0.3rem;
+    padding: 22px;
+    background: coral;
+    box-shadow: 1px 1px 12px;
+    font-weight: bold;
+}
+
+h1, h2 {
+    filter: drop-shadow(2px 2px 3px #090);
+}
+
+.order-custom .item:nth-child(1) {
+    order: 5;
+    background: lightgreen;
+}
+
+.order-custom .item:nth-child(2) {
+    order: 3;
+    background: rebeccapurple;
+}
+
+.order-custom .item:nth-child(3) {
+    order: 1;
+    background: red;
+}
+
+.order-custom .item:nth-child(4) {
+    order: 6;
+    background: orange;
+}
+
+.order-custom .item:nth-child(5) {
+    order: 2;
+    background: yellowgreen;
+}
+
+.order-custom .item:nth-child(6) {
+    order: 4;
+    background: green;
+    
+}

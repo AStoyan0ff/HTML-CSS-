@@ -1,0 +1,84 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(to bottom, blue 0%, cyan 50%, yellow 100%);
+} 
+
+.container {
+
+    width: 50vw;
+    margin: 3rem auto;
+    
+}
+
+.container div {
+
+    border: 2px solid black;
+    margin: 0 2rem 2rem 2rem;
+    box-shadow: 2px 2px grey;
+    border-radius: 0.4rem;
+}
+
+.container div::before {
+
+    display: block;
+    height: 2rem;
+    align-content: center;
+    padding-left: 0.8em;
+}
+
+.container .margin {
+    background: lightsalmon;
+}
+
+.container .margin::before {
+
+    content: "margin";
+    font-weight: bold;
+    text-shadow: 2px 2px 4px grey;
+}
+
+.container .border {
+    background-color: lemonchiffon;
+}
+
+.container .border::before {
+
+    content: "border";
+    font-weight: bold;
+    text-shadow: 2px 2px 4px grey;
+}
+
+.container .padding {
+
+    background-color: lightgreen;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px gray;
+}
+
+.container .padding::before {
+    content: "padding";
+}
+
+.container .content {
+    background-color: lightblue;
+    padding: 1em;
+    text-align: center;
+}
+
+.margin:hover {
+    background: lawngreen
+}
+.border:hover {
+    background: lightblue;
+}
+.padding:hover {
+    background: red;
+}
+.content:hover {
+    background: white;
+}

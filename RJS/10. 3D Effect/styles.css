@@ -1,0 +1,85 @@
+body {
+  background-color: #f3f3f3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  perspective: 1000px; /* 👈 добавя дълбочина за 3D ефекта */
+}
+
+form {
+  background-color: white;
+  padding: 2.5rem;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  width: 320px;
+  transform-style: preserve-3d;
+  transition: transform 0.8s ease, box-shadow 0.8s ease;
+}
+
+/* 🎯 Тук става магията */
+form:hover {
+  transform: rotateX(45deg) rotateY(0deg) translateY(20px);
+  box-shadow: 0 40px 60px rgba(0, 0, 0, 0.3);
+}
+
+/* Стил за вътрешните елементи */
+fieldset {
+  border: none;
+}
+
+legend {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  display: block;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.5rem;
+}
+
+label {
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+input[type="text"],
+input[type="password"] {
+  border: none;
+  border-bottom: 1px solid #ccc;
+  padding: 0.4rem 0;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+  border-color: #000;
+}
+
+.info {
+  color: #777;
+  font-size: 0.8rem;
+  margin-top: 0.3rem;
+}
+
+input[type="submit"] {
+  width: 100%;
+  background-color: #f3f3f3;
+  border: none;
+  padding: 0.8rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #000;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+input[type="submit"]:hover {
+  background-color: #e1e1e1;
+}

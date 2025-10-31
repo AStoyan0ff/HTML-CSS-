@@ -1,0 +1,41 @@
+body {
+    background: lightblue;
+}
+
+.container {
+
+    display: flex;
+    width: 400px;
+    padding: 1em;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    
+    border: 2px solid blue;
+    background: green;
+    box-shadow: 2px 2px 6px;
+}
+
+.container > * {
+    
+    border-radius: 0.3rem;
+    padding: 22px;
+    background: coral;
+    box-shadow: 1px 1px 12px;
+    font-weight: bold;
+}
+
+h1, h2 {
+    filter: drop-shadow(3px 3px 1px #663399);
+}
+
+.gap-row {
+    gap: 2em 0;
+}
+
+.gap-column {
+    gap: 0 2em;
+}
+
+.gap {
+    gap: 2em;
+}

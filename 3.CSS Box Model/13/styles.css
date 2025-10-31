@@ -1,0 +1,66 @@
+body {
+    background: lightblue;
+}
+
+section {
+
+    border: 2px solid black;
+    padding: 2rem;
+    position: relative;
+    background: #eee;
+}
+
+/* * h2 {
+    text-shadow: 2px 2px 3px gray;
+} */
+
+h2 {
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-shadow: 0 0 10px blue, 0 0 20px cyan;
+}
+
+
+.item {
+
+    border: 2px solid #333;
+    margin: 0.1rem;
+    padding: 0.5rem;
+    width: 4rem;
+    height: 4rem;
+    border-radius: 0.3rem;
+    box-shadow: 2px 2px 2px black;
+}
+
+.static .item {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: lightcoral;
+}
+
+.relative .item:nth-child(2) {
+
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    left: 4rem;
+    top: 2rem;
+    background: green;
+}
+
+.absolute .item:nth-child(2) {
+
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    left: 4rem;
+    top: 4rem;
+    background: lightgreen;
+}

@@ -1,0 +1,48 @@
+body {
+    background: #000;
+}
+
+.container {
+
+    display: flex;
+    width: 400px;
+    height: 200px;
+    padding: 1em;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    border: 2px solid blue;
+    background: lightblue;
+}
+
+.container > * {
+    
+    border-radius: 0.3rem;
+    padding: 22px;
+    background: coral;
+    box-shadow: 1px 1px 12px;
+    font-weight: bold;
+}
+
+h1, h2 {
+    filter: drop-shadow(2px 2px 3px #b268e7);
+}
+
+.flex-start {
+    align-content: flex-start;
+}
+
+.flex-center {
+    align-content: center;
+}
+
+.flex-end {
+    align-content: end;
+}
+
+.flex-between {
+    align-content: space-between;
+}
+
+.flex-around {
+    align-content: space-around;
+}

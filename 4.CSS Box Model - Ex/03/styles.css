@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+
+    font: 14px/1.5 "Lato", sans-serif;
+    border: 2px solid darkgreen;
+    /* margin: 0.5rem; */
+    padding: 2rem;
+    border-radius: 0.3rem;
+
+    background: 
+    linear-gradient(to bottom,
+        orange 0%,
+        cyan 50%, 
+        red 100%);
+}
+
+.section {
+
+    border: 2px solid black;
+    padding: 2rem;
+    border-radius: 0.3rem;
+    box-shadow: -1px -1px ;
+}
+
+.section:not(:first-child) {
+    margin-top: 2rem;
+}
+
+.section .wrapper {
+
+    border: 2px solid blue;
+    border-radius: 0.3rem;
+    box-shadow: -1px -1px;
+
+    padding: 2rem;
+    max-width: 66ch;
+    margin: 0 auto;
+}
+
+* p {
+
+    font-weight: bold;
+    text-shadow: -3px -3px 4px black ;
+}

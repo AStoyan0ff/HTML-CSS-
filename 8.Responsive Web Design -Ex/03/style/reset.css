@@ -1,0 +1,24 @@
+*, 
+*::before, 
+*::after {
+
+    box-sizing: inherit;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    box-sizing: border-box;
+}
+
+/* за центриране на снимки */
+
+img {
+    
+    display: block;
+    width: 100%;
+    height: auto;
+}

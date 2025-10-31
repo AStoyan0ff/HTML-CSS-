@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+@media all {
+
+    * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        padding: 2em;
+        font: 14px/1.5 Lato, sans-serif;
+    }
+    
+    body::before {
+
+        background: #369;
+        color: white;
+        padding: 1em 2em;
+        margin-bottom: 1em;
+        border-radius: 0.3em;
+    }
+
+    .header p {
+        font-style: italic;
+    }
+
+    a {
+        text-decoration: none;
+        color: inherit;
+    }
+
+    p {
+        padding-bottom: 1.5em;
+    }
+
+    h2 {
+        margin-top: 0.5em;
+    }
+
+    pre {
+        
+        max-width: 100%;
+        width: fit-content;
+        overflow: auto;
+        background:#fff;
+        text-shadow: 2px 2px 3px;
+        border-radius: 0.3em;
+        padding: 0.2em 0.4em;
+        opacity: 0.6;
+    }
+}  
+
+@media (hover: none) {
+    body::before {
+
+    display: block;
+    content: 'This device doesn't support hover';
+    }
+}
+
+@media (orientation: landscape) {
+    body::before {
+
+    display: block;
+    content: 'The device is in landscape orientation';
+    }
+}
+
+@media (width: 600px) {
+    body::before {
+
+    display: block;
+    content: 'The viewport width is 600px';
+    }
+}
+
+@media (height: 800px) {
+    body::before {
+        
+    display: block;
+    content: 'The viewport height is 800px';
+    }
+}

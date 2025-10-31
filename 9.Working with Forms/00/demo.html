@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./demo.css">
+</head>
+<body>
+    
+    <form action="https://www.google.com/search" method="get">
+        <div class="field">
+            <label for="question">Search</label>
+            <input name="q" id="question" type="text" >
+            <button>Submit</button>
+        </div>  
+
+        <!-- Радио бутони -->
+        <div class="field">
+            <h6>What?</h6>
+            <input type="radio" name="awsome" id="awsome-yes"> 
+            <label for="awsome-yes">Yes</label> 
+        
+            <input type="radio" name="awsome" id="awsome-no"> 
+            <label for="awsome-no">No</label>
+
+            <input type="radio" name="awsome" id="awsome-not-sure"> 
+            <label for="awsome-not-sure">Not Sure</label>    
+        </div>    
+        <!-- Select box -->
+
+        <div class="field">
+            <h6>WTF?</h6>
+            <select name="awsome" id="awsome">
+                <option value="yes">Yes</option>
+                <option value="no">No</option>
+                <option value="not-sure">Not sure</option>
+            </select>
+        </div>
+
+
+        <!-- textarea -->
+
+        <div class="field">
+            <label for="message">Yeour message</label>
+            <div class="area">
+                <textarea name="message" id="message"></textarea>
+            </div>
+        </div>
+
+        
+
+    </form>
+
+</body>
+</html>

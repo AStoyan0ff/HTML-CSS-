@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    background: lightblue;
+    font: 14px/1.5 Lato, sans-serif;
+    margin: 0;
+    padding: 4em 2em;
+}
+
+.container {
+
+    background: whitesmoke;
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 2em;
+    border-radius: 0.3em;
+    box-shadow: 0 0 1em 0 rgb(0, 0, 0, 0.4);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2em;
+}
+
+.container > * {
+
+    border: 1px solid grey;
+    background: lightgray;
+    padding: 1em;
+    border-radius: 0.3em;
+    box-shadow: 2px 2px 5px;
+}
+
+.container > header, .container > footer {
+    flex: 1 1 100%;
+}
+
+.container > main {
+    flex-grow: 8;
+}
+
+.container > aside {
+    flex-grow: 3;
+}
+
+.container + .container {
+    margin-top: 3em;
+}
+
+.container .right > header {
+    order: 1;
+}
+
+.container .right > aside {
+    order: 2;
+}
+
+.container .right > main {
+    order: 3;
+}
+
+.container .right > footer {
+    order: 4;
+}
+
+* p {
+  
+    font-weight: bold;
+    text-shadow: 1px 1px 5px;
+} 
+
+
+

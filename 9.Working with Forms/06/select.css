@@ -1,0 +1,70 @@
+@import url(https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap);
+
+:root {
+    --clr-bgr: lightblue;
+    --clr-white: #fff;
+    --clr-gray: #ccc;
+    --clr-red: red;
+    --clr-greeen: #090;
+
+    --bx-shadow: 0 0 1.5em 0 rgb(0, 0, 0, 0.3);
+    --txt-shadow: 1px 1px 5px;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    font-family: 16px/1.5 "Inter", sans-serif;
+    padding: 1.5rem 2rem;
+    background: var(--clr-bgr);
+}
+
+
+h2 {
+    text-shadow: var(--txt-shadow);
+    margin-top: 1.5rem 0.5rem;
+    padding: 0;
+}
+
+header p, label {
+
+    padding-top: 0.5rem 0;
+    text-shadow: var(--txt-shadow);
+    opacity: 0.9;
+}
+
+
+
+
+pre {
+
+    margin: 1.5rem 0;
+    background: var(--clr-white);
+    box-shadow: var(--bx-shadow);
+    text-shadow: var(--txt-shadow);
+    border-radius: 0.3rem;
+    opacity: 0.6;
+}
+
+form {
+    font-weight: bold;
+}
+
+.select {
+
+    border-radius: 0.3em;
+    font-weight: bold;
+    padding: 0.5em 1em;
+    color: #fff;
+    background: coral;
+}
+
+.option {
+    font-style: normal;
+    
+}

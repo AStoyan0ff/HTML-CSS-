@@ -1,0 +1,177 @@
+body {
+    
+    background: wheat;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 2em 2em;
+
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.navigation {
+
+    background: lightblue;
+    padding: 0.5em;
+    border-radius: 0.3em;
+    box-shadow: 2px 2px 5px;
+    display: inline-block;
+}
+
+.navigation ul {
+
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navigation > ul {
+    display: flex;
+    gap: 0.8em;
+}
+
+.navigation >ul > li {
+    position: relative;
+}
+
+.navigation a {
+
+    display: block;
+    padding: 0.6em 1.2em;
+    background: white;
+    border-radius: 0.3em;
+    box-shadow:  2px 2px 5px gray;
+    text-decoration: none;
+    color: orange;
+   
+}
+
+.navigation a:hover {
+    background: green;
+}
+
+
+
+/* Под меню */
+.navigation li ul {
+
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    margin-top: 0.5em;
+    background: none;
+    padding: 0;
+}
+
+.navigation li:hover > ul {
+    display: block;
+}
+
+.navigation li ul li a {
+
+    background: white;
+    margin-bottom: 0.6em;
+    border-radius: 0.3em;
+    box-shadow: 2px 2px 5px;
+    white-space: nowrap;
+}
+
+/* Второ подменю */
+
+.navigation li ul li ul {
+
+    top: 0;
+    left: 100%;
+    margin-left: 0.6em;
+}
+
+
+
+
+/* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    
+    background: wheat;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 2em 2em;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.navigation ul ul,
+.navigation {
+
+    background: lightblue;
+    border-radius: 0.3em;
+    border: 1px solid gray;
+    box-shadow: 2px 2px 5px;
+}
+
+.navigation > ul {
+    display: flex;
+    padding: 0 0.5em;
+}
+
+.navigation ul ul {
+
+    display: none;
+    flex-direction: column;
+    padding: 0.3em 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 18em;
+    z-index: 200;
+    background: white;
+}
+
+.navigation {
+
+    top: 0.3em;
+    left: 100%;
+}
+
+.navigation li {
+
+    display: block;
+    list-style: none outside;
+    position: relative;
+    padding: 0.5em 0.3em;
+}
+
+.navigation a {
+
+    display: block;
+    text-decoration: none;
+    color: darkslategray;
+    padding: 0.5em 1em;
+    background: white;
+    border: 1px solid grey;
+    border-radius: 0.3em;
+    line-height: 1.5;
+    box-shadow: 0 0 0.3em;
+}
+
+.navigation li:hover > a, 
+.navigation a:hover {
+
+    background: lightgreen;
+    color: cornflowerblue;
+}
+
+.navigation li:hover > a {
+    position: relative;
+    z-index: 300;
+}
+
+.navigation li:hover > ul {
+    display: flex;
+} */

@@ -1,0 +1,43 @@
+body {
+    background: black;
+}
+
+.container {
+
+    display: flex;
+    border: 2px solid blue;
+    background: lightblue;
+    border-radius: 0.3rem;
+    padding: 1rem;
+    width: 400px;
+}
+
+.container .items {
+
+    border: solid black;
+    border-radius: 0.3rem;
+    padding: 1rem;
+    background: coral;
+    box-shadow: 1px 1px 5px;
+    font-weight: bold;
+}
+
+.row {
+    flex-direction: row
+}
+
+.row-reverse {
+    flex-direction: row-reverse;
+}
+
+.column {
+    flex-direction: column;
+}
+
+.column-reverse {
+    flex-direction: column-reverse;
+}
+
+h1, h3 {
+    filter: drop-shadow(1px 1px 2px rgb(242, 244, 240));
+}

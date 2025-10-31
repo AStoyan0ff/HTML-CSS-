@@ -1,0 +1,59 @@
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    background: lightblue;
+    padding: 8em 2em;
+}
+
+.container {
+
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.calendar {
+
+    display: flex;
+    border: 1px solid gray;
+    outline: 2px solid white;
+    border-radius: 0.3em;
+    overflow: hidden;
+    box-shadow: 0 0 1em 0;
+}
+
+.calendar section {
+    
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.calendar span {
+
+    border: none;
+    background: white;
+    padding: 2em;
+    text-align: center;
+
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: auto;
+    
+    opacity: 0.6;
+    box-shadow: 0 0 1em 0 rgba(0, 0, 0, 0.5);
+    text-shadow: 2px 2px 5px;
+}
+/* първия елемент от span */
+.calendar .workWeek span:nth-of-type(1),
+/* третия елемент отзад-напред oт span*/
+.calendar .workWeek span:nth-last-of-type(3) {
+    flex-grow: 0;
+    flex-shrink: 0;
+    flex-basis: 100%;
+    color: green;
+}

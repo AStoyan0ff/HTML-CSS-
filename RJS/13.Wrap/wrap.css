@@ -1,0 +1,24 @@
+.container {
+    background: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1em;
+    background: white;
+    height: 10vh;
+}
+
+.box {
+
+    background: coral;
+    border-radius: 0.3em;
+    flex: 0 0 150px;
+    height: 100px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 7xp;
+}
